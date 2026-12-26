@@ -1,0 +1,50 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      replicad:
+        specifier: ^1.2.2
+        version: 1.2.2
+      replicad-opencascadejs:
+        specifier: ^1.2.1
+        version: 1.2.1
+
+packages:
+
+  '@types/opentype.js@1.3.10':
+    resolution: {integrity: sha512-F67EFyk6j02okHz5JCgata3ZRAcZi9GLnzmkHw/rzJq3OCc8/ZVdoKrxMTYjcQP6IYHGBz2cav1cpzkOkPiPCQ==}
+
+  flatbush@4.10.0:
+    resolution: {integrity: sha512-YO9i4RB4mkB+zVtuywtfFtfN192bgllytr0ioHk0b9CrFvBzCF8lA6+VeqtSHnNwNRqq+7Fzi4sCheLVHKeMsQ==}
+
+  opentype.js@2.0.0:
+    resolution: {integrity: sha512-kCyjv6xdDY1W/jLWZ/L3QhhTlKUqDZMQ5+Jdlw12b3dXkKNpYBqqlMMj0YDQPShWFTMwgZI1hG14kN3XUDSg/A==}
+    hasBin: true
+
+  replicad-opencascadejs@1.2.1:
+    resolution: {integrity: sha512-nFWkL5+24JiN1sv5fLGhdQr3FKCOLR3PIBkeZJcLm37p4eraEtD7Jueo8dP2BoqClJwb9hTSkf2QMli3GVqhpg==}
+
+  replicad@1.2.2:
+    resolution: {integrity: sha512-M/sPKWuwTw/hItR9A17vMrivgB0BfS0IqnFmlZoTw0bfBCtpLM3V7jBo0UhEFI6Ox1qic/7zym5B93vJn5G7qw==}
+
+snapshots:
+
+  '@types/opentype.js@1.3.10': {}
+
+  flatbush@4.10.0: {}
+
+  opentype.js@2.0.0: {}
+
+  replicad-opencascadejs@1.2.1: {}
+
+  replicad@1.2.2:
+    dependencies:
+      '@types/opentype.js': 1.3.10
+      flatbush: 4.10.0
+      opentype.js: 2.0.0

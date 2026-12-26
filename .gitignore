@@ -1,0 +1,5 @@
+node_modules/
+cad_outputs/
+*.log
+.DS_Store
+Thumbs.db
