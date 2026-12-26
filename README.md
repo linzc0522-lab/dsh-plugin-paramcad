@@ -2,9 +2,17 @@
 
 将 **ParamCAD Studio**（融合 SolidCraft、sand3d、Sculta 与浙大 CADDesigner ECIP/QL 范式）打包为标准 **DeepSeek Harness (`@deepseek-ai/dsh`) 插件组合包**，安装后任何 DSH 用户都可以在对话中直接让智能体设计精确的工业 3D B-Rep 零件并导出至 **SolidWorks**！
 
-## 插件提供的能力
+## v2.0 可视化工作台核心能力（参考 `dsh-worktable` 风格）
 
-1. **4 个原生 Agent CAD 工具**（`dsh web` 与 `dsh --profile headless` 均可用）：
+1. **零侵入 DeepSeek Harness 内嵌分屏停靠栏（`Alt + C` 一键唤出）**：
+   - 安装后打开 `dsh web`，页面右下角自动出现 **「🖥️ ParamCAD 工作台」** 悬浮入口；
+   - 支持 **分屏联调模式**（左侧可拖拽宽度的 ParamCAD 多窗口工作台 + 右侧保持原生 DeepSeek Harness 对话流实时联动！）与 **全屏工作台模式**，兼容 DSH 0.1.x / 0.2.x / 0.3.x 全版本。
+2. **蓝图网格「控制室」+ 可收起侧边栏「应用抽屉」**：
+   - 左侧可收起为 `56px` 图标轨的项目抽屉，顶部固定 **「🖥️ 控制室」**，每个零件项目带实时霓虹状态小灯（蓝灯呼吸=构建中 / 绿灯=已完成 / 黄灯=待决定）；
+   - 控制室采用工程蓝图网格底纹 + 玻璃拟态霓虹卡片（支持 2/3/4 列切换与 `+ 添加零件项目` 向导），并支持深色蓝图 / 浅色工程双主题。
+3. **可停靠多窗口分栏建模工作区**：
+   - 内置 **三栏工作台 / 四窗格总览 (2×2) / 双屏设计 / 沉浸 3D** 4 套布局预设，支持任意拖拽分割线缩放、单窗最大化/还原，以及实时 4 视图 OpenCASCADE 消隐工程蓝图窗格。
+4. **4 个原生 Agent CAD 工具**（`dsh web` 与 `dsh --profile headless` 均可用）：
    - `cad_build_model`：运行内置 OpenCASCADE WASM 工业内核，执行 ECIP / Sculta-Pipe 脚本或内置工业案例，自动校验水密流形与包围盒，直接向工作区输出：
      - `.step`（ISO 10303-21 AP214 真 B-Rep 解析实体，毫米单位，可直接拖入 SolidWorks 打开）
      - `_SolidWorksMacro.bas`（SolidWorks 参数化 VBA 宏）
