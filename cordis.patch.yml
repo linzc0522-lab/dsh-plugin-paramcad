@@ -1,11 +1,11 @@
-# DeepSeek Harness profile bundle patch for ParamCAD Studio
-# Automatically registers:
-#   - 4 Agent CAD tools (cad_build_model, cad_list_cases, cad_get_api_docs, cad_open_studio)
-#   - ECIP & SolidWorks system prompt guidance
-#   - Interactive 3D ParamCAD Studio web surface at /paramcad (when running under `dsh web`)
+# DeepSeek Harness profile bundle patch for ParamCAD Worktable (v2.1)
+# Works in Desktop App (Electron), Web (`dsh web`), and Headless (`dsh --profile headless`):
+#   - Host half (lib/index.js): 4 CAD tools + always-on 127.0.0.1:17580 studio server + webServer routes
+#   - Client half (lib/client.js): native DSH split-screen ParamCAD Worktable dock (Alt+C)
 - insert:
     - id: paramcad
       name: 'dsh-plugin-paramcad'
       config:
         routePrefix: '/paramcad'
         outputDir: 'cad_outputs'
+        studioPort: 17580
