@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-paramcad",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "DeepSeek Harness parametric B-Rep CAD Worktable plugin (Control Room + Dockable 3D Studio + ECIP/Sculta-Pipe + OpenCASCADE WASM + SolidWorks STEP/VBA Export)",
   "keywords": [
     "deepseek-harness",
